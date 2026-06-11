@@ -1,18 +1,38 @@
-## Getting Started
+Flappy Bird - Java Swing
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Un clone al jocului Flappy Bird implementat în Java folosind Swing.
 
-## Folder Structure
+Descriere
 
-The workspace contains two folders by default, where:
+Controlezi o pasăre care trebuie să treacă printre țevi fără să le atingă. La fiecare pereche de țevi trecută, primești un punct. Jocul se termină dacă pasărea lovește o țeavă sau cade jos.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Structura proiectului
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+FlappyBird/
+├── src/
+│   ├── App.java
+│   ├── FlappyBird.java
+│   ├── flappybirdbg.png      # imaginea de fundal
+│   ├── flappybird.png        # sprite-ul păsării
+│   ├── toppipe.png           # imaginea țevii de sus
+│   └── bottompipe.png        # imaginea țevii de jos
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Cum se joacă
 
-## Dependency Management
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+SPACE — pasărea sare în sus
+Evită țevile care vin din dreapta
+Dacă mori, apasă SPACE din nou pentru a reîncepe
+
+
+Funcționalități implementate
+
+
+Randare grafică cu JPanel și paintComponent
+Animație fluidă cu javax.swing.Timer la ~60 FPS
+Generare aleatorie de țevi la fiecare 1.5 secunde
+Detectare coliziuni între pasăre și țevi
+Sistem de scor (0.5 puncte per țeavă trecută)
+Ecran de Game Over cu scorul final
+Restart la apăsarea SPACE după game over
+Gravitație și viteză verticală pentru pasăre
